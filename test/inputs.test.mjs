@@ -15,6 +15,8 @@ test('现场来件包含用于联调的字段关系', () => {
   assert.ok(input.observations.some(row => row.tags?.includes(input.proofs[0].tag) && row.window === 2));
   assert.ok(input.readHealth.some(row => row.good === false));
   assert.ok(input.moves.some(move => move.kind === 'return' && input.proofs.some(proof => proof.tag === move.tag)));
+  assert.ok(input.need.some(row=>row.mode==='fixed-lot' && input.productLots.some(tag=>tag.lot===row.lot)));
+  assert.equal(input.mixedTote.filter(row=>row.kind==='inspect-tag').length,1);
 });
 
 test('消息保持资料顺序并原样送达本机接收端', async t => {

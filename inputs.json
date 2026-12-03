@@ -179,5 +179,79 @@
       "tray": "tray-2",
       "atWindow": 3
     }
+  ],
+  "crossAisle": [
+    {
+      "id": "x7",
+      "atWindow": 2,
+      "layout": "shift-b",
+      "tray": "tray-1",
+      "zones": [
+        "z2"
+      ]
+    },
+    {
+      "id": "x8",
+      "atWindow": 3,
+      "layout": "shift-b",
+      "tray": "tray-2",
+      "zones": [
+        "z2",
+        "z3"
+      ]
+    }
+  ],
+  "productLots": [
+    {
+      "tag": "T1",
+      "lot": "A-4"
+    },
+    {
+      "tag": "T2",
+      "lot": "B-4"
+    },
+    {
+      "tag": "T3",
+      "lot": "R-2"
+    }
+  ],
+  "need": [
+    {
+      "id": "a7",
+      "sku": "Q",
+      "qty": 1,
+      "mode": "fixed-lot",
+      "lot": "A-4",
+      "tray": "tray-1"
+    },
+    {
+      "id": "a8",
+      "sku": "Q",
+      "qty": 1,
+      "mode": "same-sku",
+      "tray": "tray-2"
+    }
+  ],
+  "mixedTote": [
+    {
+      "id": "tote-3",
+      "kind": "receive",
+      "tray": "tray-2",
+      "declaredTags": [
+        "T2",
+        "T1"
+      ]
+    },
+    {
+      "id": "tote-4",
+      "kind": "open",
+      "tray": "tray-2"
+    },
+    {
+      "id": "tote-5",
+      "kind": "inspect-tag",
+      "tray": "tray-2",
+      "tag": "T2"
+    }
   ]
 }
