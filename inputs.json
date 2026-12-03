@@ -1,0 +1,183 @@
+{
+  "shelves": [
+    {
+      "tray": "tray-1",
+      "zones": [
+        "z1",
+        "z2"
+      ]
+    },
+    {
+      "tray": "tray-2",
+      "zones": [
+        "z2",
+        "z3"
+      ]
+    },
+    {
+      "tray": "tray-3",
+      "zones": [
+        "z4"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "tag": "T1",
+      "sku": "Q",
+      "grams": [
+        86,
+        92
+      ]
+    },
+    {
+      "tag": "T2",
+      "sku": "Q",
+      "grams": [
+        86,
+        92
+      ]
+    },
+    {
+      "tag": "T3",
+      "sku": "R",
+      "grams": [
+        141,
+        145
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "window": 1,
+      "zone": "z2",
+      "tags": [
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "window": 1,
+      "zone": "z1",
+      "tags": [
+        "T1"
+      ]
+    },
+    {
+      "window": 1,
+      "tray": "tray-1",
+      "grams": 90
+    },
+    {
+      "window": 1,
+      "tray": "tray-2",
+      "grams": 90
+    },
+    {
+      "window": 2,
+      "zone": "z2",
+      "tags": [
+        "T1"
+      ]
+    },
+    {
+      "window": 2,
+      "tray": "tray-1",
+      "grams": 0
+    },
+    {
+      "window": 2,
+      "tray": "tray-2",
+      "grams": 177
+    },
+    {
+      "window": 2,
+      "tray": "tray-3",
+      "grams": 0
+    }
+  ],
+  "readHealth": [
+    {
+      "window": 2,
+      "zone": "z1",
+      "good": false
+    },
+    {
+      "window": 2,
+      "zone": "z3",
+      "good": true
+    },
+    {
+      "window": 2,
+      "zone": "z4",
+      "good": true
+    }
+  ],
+  "picks": [
+    {
+      "id": "p4",
+      "sku": "Q",
+      "qty": 1
+    },
+    {
+      "id": "p5",
+      "sku": "R",
+      "qty": 1
+    }
+  ],
+  "proofs": [
+    {
+      "id": "scan-5",
+      "pick": "p4",
+      "tag": "T1",
+      "device": "g1",
+      "offline": true
+    }
+  ],
+  "moves": [
+    {
+      "id": "put1",
+      "tag": "T2",
+      "kind": "delivery",
+      "tray": "tray-2"
+    },
+    {
+      "id": "put2",
+      "tag": "T1",
+      "kind": "return",
+      "tray": "tray-2"
+    }
+  ],
+  "counts": [
+    {
+      "atWindow": 3,
+      "tray": "tray-2",
+      "operator": "checker-1",
+      "tags": [
+        "T2"
+      ]
+    },
+    {
+      "atWindow": 3,
+      "tray": "tray-3",
+      "operator": "checker-1",
+      "tags": []
+    }
+  ],
+  "intake": [
+    {
+      "id": "reserve-3",
+      "pick": "p4",
+      "device": "g1",
+      "tag": "T1",
+      "atWindow": 1
+    },
+    {
+      "id": "release-4",
+      "move": "put1",
+      "tag": "T2",
+      "tray": "tray-2",
+      "atWindow": 3
+    }
+  ]
+}
